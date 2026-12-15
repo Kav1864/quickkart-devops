@@ -1,0 +1,19 @@
+
+apiVersion: v1
+kind: Service
+
+metadata:
+  name: quickkart-backend-service
+  namespace: quickkart
+
+spec:
+  type: ClusterIP
+
+  selector:
+    app: quickkart-backend
+
+  ports:
+    - port: 80
+      targetPort: 8000
+      protocol: TCP
+
