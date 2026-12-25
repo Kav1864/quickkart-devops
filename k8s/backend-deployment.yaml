@@ -30,6 +30,11 @@ spec:
 
       containers:
         - name: backend
+          envFrom:
+            - configMapRef: 
+                name: quickkart-config 
+
+
           image: 903859732591.dkr.ecr.us-east-1.amazonaws.com/quickkart-backend:v1
           ports:
             - containerPort: 8000
