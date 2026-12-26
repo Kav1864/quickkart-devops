@@ -33,7 +33,9 @@ spec:
           envFrom:
             - configMapRef: 
                 name: quickkart-config 
-
+          envFrom:
+            - secretRef:
+                name: quickkart-db-secret
 
           image: 903859732591.dkr.ecr.us-east-1.amazonaws.com/quickkart-backend:v1
           ports:
